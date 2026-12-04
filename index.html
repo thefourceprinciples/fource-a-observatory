@@ -334,7 +334,7 @@
             <polygon id="el-diamond" class="t-elem" points="160,40 280,160 160,280 40,160" onclick="selectTalismanStep(2)" />
             <polygon id="el-upper" class="t-elem" points="160,40 245,160 75,160" onclick="selectTalismanStep(5)" />
             <polygon id="el-lower" class="t-elem" points="75,160 245,160 160,280" onclick="selectTalismanStep(7)" />
-            <line id="el-vertical" class="t-elem" x1="160" y1="20" x2="160" y2="300" />
+            <line id="el-vertical" class="t-elem" x1="160" y1="20" x2="160" y2="300" onclick="selectTalismanStep(5)" />
             <line id="el-horizontal" class="t-elem" x1="20" y1="160" x2="300" y2="160" onclick="selectTalismanStep(6)" />
             <circle id="el-center" class="t-elem lit" cx="160" cy="160" r="24" onclick="selectTalismanStep(1)" />
           </svg>
@@ -352,10 +352,11 @@
           <li id="st-2" onclick="selectTalismanStep(2)"><strong>2. Diamond:</strong> "Shape the signal." <span class="op">Encode x &isin; X</span></li>
           <li id="st-3" onclick="selectTalismanStep(3)"><strong>3. Mandorla / Halo:</strong> "Hold the boundary." <span class="op">Regime F(K)</span></li>
           <li id="st-4" onclick="selectTalismanStep(4)"><strong>4. Crescents:</strong> "Let polarity become relation." <span class="op">align(x, y)</span></li>
-          <li id="st-5" onclick="selectTalismanStep(5)"><strong>5. Upper Triangle:</strong> "Clarify the vector." <span class="op">Gate &tau;</span></li>
-          <li id="st-6" onclick="selectTalismanStep(6)"><strong>6. Horizontal Axis:</strong> "Couple without force." <span class="op">x &otimes; y</span></li>
-          <li id="st-7" onclick="selectTalismanStep(7)"><strong>7. Lower Triangle:</strong> "Let matter answer lawfully." <span class="op">&Pi;_K(x &otimes; y)</span></li>
-          <li id="st-8" onclick="selectTalismanStep(8)"><strong>8. Return to Center:</strong> "Return clean." <span class="op">Stabilize R</span></li>
+          <li id="st-5" onclick="selectTalismanStep(5)"><strong>5. Vertical Axis:</strong> "Above enters below; below returns above." <span class="op">Transduce T_&updownarrow;</span></li>
+          <li id="st-6" onclick="selectTalismanStep(6)"><strong>6. Upper Triangle:</strong> "Clarify the vector." <span class="op">Gate &tau;</span></li>
+          <li id="st-7" onclick="selectTalismanStep(7)"><strong>7. Horizontal Axis:</strong> "Couple without force." <span class="op">x &otimes; y</span></li>
+          <li id="st-8" onclick="selectTalismanStep(8)"><strong>8. Lower Triangle:</strong> "Let matter answer lawfully." <span class="op">&Pi;_K(x &otimes; y)</span></li>
+          <li id="st-9" onclick="selectTalismanStep(9)"><strong>9. Return to Center:</strong> "Return clean." <span class="op">Stabilize R</span></li>
         </ul>
         <div id="talisman-detail" class="output-box">Step 1 Active: Establishes zero-noise equilibrium baseline before introducing signal inputs.</div>
       </div>
