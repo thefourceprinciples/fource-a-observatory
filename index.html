@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fource-A v0.1 | CUC Observatory &amp; Subspace Interface</title>
+  <title>Fource-A v0.1 | CUC Observatory &amp; Visual Telemetry</title>
   <style>
     :root {
-      --bg: #090d14;
-      --panel: #111827;
-      --panel-alt: #0d131f;
-      --border: #233046;
+      --bg: #080c13;
+      --panel: #101725;
+      --panel-alt: #0c121e;
+      --border: #223047;
       --text: #e6edf7;
       --muted: #8b9bb4;
       --accent: #38bdf8;
@@ -27,9 +27,9 @@
       line-height: 1.5;
     }
     header {
-      padding: 1.35rem 2rem;
+      padding: 1.25rem 2rem;
       border-bottom: 1px solid var(--border);
-      background: linear-gradient(180deg, #131c2e 0%, #090d14 100%);
+      background: linear-gradient(180deg, #131d30 0%, #080c13 100%);
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
@@ -38,21 +38,21 @@
     }
     header h1 {
       margin: 0;
-      font-size: 1.3rem;
+      font-size: 1.28rem;
       letter-spacing: 0.04em;
       color: var(--accent);
     }
     header p {
       margin: 0.2rem 0 0;
-      font-size: 0.84rem;
+      font-size: 0.83rem;
       color: var(--muted);
     }
     .provenance-bar {
-      background: #070a10;
+      background: #06090f;
       border-bottom: 1px solid var(--border);
-      padding: 0.55rem 2rem;
+      padding: 0.5rem 2rem;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.78rem;
+      font-size: 0.77rem;
       color: var(--good);
       display: flex;
       flex-wrap: wrap;
@@ -68,27 +68,27 @@
       border-radius: 4px;
       cursor: pointer;
       font-family: inherit;
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       font-weight: 600;
     }
-    .provenance-bar button:hover { background: rgba(52, 211, 153, 0.25); }
+    .provenance-bar button:hover { background: rgba(52, 211, 153, 0.26); }
     nav {
       display: flex;
       gap: 0.5rem;
-      padding: 0.75rem 2rem;
+      padding: 0.7rem 2rem;
       border-bottom: 1px solid var(--border);
-      background: #0c121d;
+      background: #0b111c;
       overflow-x: auto;
     }
     nav button {
       background: transparent;
       border: 1px solid var(--border);
       color: var(--muted);
-      padding: 0.5rem 0.95rem;
+      padding: 0.48rem 0.9rem;
       border-radius: 6px;
       cursor: pointer;
       font-weight: 600;
-      font-size: 0.84rem;
+      font-size: 0.83rem;
       white-space: nowrap;
       transition: all 0.15s;
     }
@@ -98,7 +98,7 @@
       color: var(--text);
     }
     main {
-      max-width: 1180px;
+      max-width: 1200px;
       margin: 1.5rem auto;
       padding: 0 1.5rem 3rem;
     }
@@ -106,27 +106,27 @@
     .tab.active { display: block; }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
       gap: 1.25rem;
     }
     .card {
       background: var(--panel);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 1.25rem;
+      padding: 1.2rem;
     }
     .card h2 {
       margin: 0 0 0.75rem;
-      font-size: 1.02rem;
+      font-size: 1rem;
       color: var(--accent);
       border-bottom: 1px solid var(--border);
-      padding-bottom: 0.5rem;
+      padding-bottom: 0.45rem;
     }
     label {
       display: block;
-      font-size: 0.81rem;
+      font-size: 0.8rem;
       color: var(--muted);
-      margin-top: 0.65rem;
+      margin-top: 0.6rem;
     }
     input[type="number"], input[type="range"], select {
       width: 100%;
@@ -134,90 +134,80 @@
       background: var(--panel-alt);
       border: 1px solid var(--border);
       color: var(--text);
-      padding: 0.45rem 0.6rem;
+      padding: 0.42rem 0.6rem;
       border-radius: 6px;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
     }
-    .row { display: flex; gap: 0.75rem; }
+    .row { display: flex; gap: 0.7rem; }
     .row > div { flex: 1; }
     button.action {
-      margin-top: 1rem;
+      margin-top: 0.95rem;
       width: 100%;
-      padding: 0.65rem;
+      padding: 0.62rem;
       background: var(--accent);
       color: #06101a;
       border: none;
       border-radius: 6px;
       font-weight: 700;
       cursor: pointer;
-      font-size: 0.88rem;
+      font-size: 0.87rem;
     }
     button.action:hover { opacity: 0.92; }
     button.secondary {
-      margin-top: 0.6rem;
+      margin-top: 0.55rem;
       width: 100%;
-      padding: 0.55rem;
+      padding: 0.52rem;
       background: rgba(167, 139, 250, 0.16);
       color: var(--accent2);
       border: 1px solid var(--accent2);
       border-radius: 6px;
       font-weight: 600;
       cursor: pointer;
-      font-size: 0.84rem;
+      font-size: 0.83rem;
     }
     .output-box {
-      margin-top: 0.85rem;
-      background: #070a10;
+      margin-top: 0.8rem;
+      background: #06090f;
       border: 1px solid var(--border);
       border-radius: 6px;
-      padding: 0.85rem;
+      padding: 0.8rem;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.82rem;
+      font-size: 0.81rem;
       white-space: pre-wrap;
       color: #cbd5e1;
       overflow-x: auto;
     }
+    .viz-box {
+      background: #06090f;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.65rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 0.85rem;
+    }
+    canvas {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 4px;
+    }
     .metric-big {
-      font-size: 1.75rem;
+      font-size: 1.7rem;
       font-weight: 700;
       color: var(--good);
-    }
-    .bar-wrap {
-      background: #070a10;
-      border: 1px solid var(--border);
-      height: 12px;
-      border-radius: 999px;
-      overflow: hidden;
-      margin: 0.35rem 0 0.75rem;
-    }
-    .bar-fill {
-      height: 100%;
-      background: linear-gradient(90deg, var(--accent2), var(--accent));
-      transition: width 0.25s;
     }
     .slider-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 0.75rem;
-      margin-top: 0.5rem;
+      gap: 0.65rem;
+      margin-top: 0.45rem;
     }
-    .slider-row span.lbl { font-size: 0.82rem; min-width: 155px; }
-    .slider-row span.val { font-family: monospace; font-size: 0.84rem; color: var(--accent); min-width: 38px; text-align: right; }
-    .talisman-wrap {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      background: #070a10;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 1rem;
-    }
-    svg#fource-talisman {
-      width: 100%;
-      max-width: 340px;
-      height: auto;
-    }
+    .slider-row span.lbl { font-size: 0.81rem; min-width: 150px; }
+    .slider-row span.val { font-family: monospace; font-size: 0.83rem; color: var(--accent); min-width: 38px; text-align: right; }
     .t-elem {
       stroke: #334155;
       stroke-width: 2;
@@ -232,20 +222,15 @@
       fill: rgba(251, 191, 36, 0.16);
       filter: drop-shadow(0 0 8px rgba(251, 191, 36, 0.65));
     }
-    .step-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
+    .step-list { list-style: none; padding: 0; margin: 0; }
     .step-list li {
-      padding: 0.55rem 0.75rem;
+      padding: 0.5rem 0.7rem;
       border: 1px solid var(--border);
       border-radius: 6px;
-      margin-bottom: 0.45rem;
-      font-size: 0.83rem;
+      margin-bottom: 0.42rem;
+      font-size: 0.82rem;
       cursor: pointer;
       background: var(--panel-alt);
-      transition: all 0.15s;
     }
     .step-list li.active-step {
       border-color: var(--gold);
@@ -256,7 +241,7 @@
       float: right;
       font-family: monospace;
       color: var(--accent);
-      font-size: 0.78rem;
+      font-size: 0.77rem;
     }
   </style>
 </head>
@@ -264,10 +249,10 @@
 
 <header>
   <div>
-    <h1>FOURCE-A v0.1 // CUC COMPUTATIONAL OBSERVATORY</h1>
-    <p>Compose (&otimes;) &rarr; Constrain (&Pi;<sub>K</sub>) &rarr; Stabilize (R) &bull; Local-Global Coherence &bull; Apophatic Subspace Interface</p>
+    <h1>FOURCE-A v0.1 // CUC VISUAL OBSERVATORY</h1>
+    <p>Compose (&otimes;) &rarr; Constrain (&Pi;<sub>K</sub>) &rarr; Stabilize (R) &bull; Attractor Telemetry &bull; Adelic Radar &bull; Apophatic DSP</p>
   </div>
-  <span style="font-size:0.78rem;color:var(--gold);border:1px solid var(--gold);padding:0.3rem 0.7rem;border-radius:999px;">SPEC: fource-a-v0.1</span>
+  <span style="font-size:0.77rem;color:var(--gold);border:1px solid var(--gold);padding:0.28rem 0.68rem;border-radius:999px;">SPEC: fource-a-v0.1</span>
 </header>
 
 <div class="provenance-bar">
@@ -279,14 +264,14 @@
 </div>
 
 <nav>
-  <button class="active" onclick="switchTab('algebra', this)">1. Fource-A Pipeline (&star;<sub>K</sub>)</button>
+  <button class="active" onclick="switchTab('algebra', this)">1. Fource-A &amp; Trajectory Plot</button>
   <button onclick="switchTab('talisman', this)">2. Talisman State Machine</button>
-  <button onclick="switchTab('lgc', this)">3. LGC-002 Audit Card</button>
-  <button onclick="switchTab('sensor', this)">4. Apophatic Sensor Audit</button>
+  <button onclick="switchTab('lgc', this)">3. LGC-002 Adelic Radar</button>
+  <button onclick="switchTab('sensor', this)">4. Apophatic Oscilloscope</button>
   <button onclick="switchTab('divination', this)">5. Historical Oracles</button>
 </nav>
 <main>
-  <!-- TAB 1: FOURCE-A PIPELINE -->
+  <!-- TAB 1: FOURCE-A PIPELINE + TRAJECTORY CANVAS + RESIDUE CLOCK -->
   <section id="tab-algebra" class="tab active">
     <div class="grid">
       <div class="card">
@@ -314,25 +299,33 @@
           <div><input type="number" id="zv" value="-4" step="0.5"></div>
           <div><select id="zr"><option value="0">r = 0</option><option value="2">r = 2</option><option value="4" selected>r = 4</option></select></div>
         </div>
-        <button class="action" onclick="runAlgebra()">Execute &star;<sub>K</sub> Pipeline &amp; Stamp SHA-256</button>
+        <button class="action" onclick="runAlgebra()">Execute &star;<sub>K</sub> Pipeline &amp; Render Telemetry</button>
+
+        <h2 style="margin-top:1.2rem;">Modular Residue Clock (&Zopf;<sub>6</sub> Lattice)</h2>
+        <div class="viz-box" style="margin-bottom:0;">
+          <svg id="residue-clock" viewBox="0 0 240 240" style="max-width:215px;"></svg>
+        </div>
       </div>
 
       <div class="card">
+        <h2>Attractor Basin &amp; Non-Associativity Trajectory</h2>
+        <div class="viz-box">
+          <canvas id="basin-canvas" width="540" height="230"></canvas>
+        </div>
         <h2>Pairwise Pipeline: X &star;<sub>K</sub> Y</h2>
         <div id="pair-output" class="output-box">Initializing...</div>
-        <h2 style="margin-top:1.25rem;">Non-Associative Execution Trees</h2>
+        <h2 style="margin-top:1rem;">Non-Associative Execution Trees</h2>
         <div id="assoc-output" class="output-box">Initializing...</div>
       </div>
     </div>
   </section>
-
   <!-- TAB 2: TALISMAN STATE MACHINE -->
   <section id="tab-talisman" class="tab">
     <div class="grid">
       <div class="card">
         <h2>Fource Talisman &harr; Fource-A Operator Map</h2>
-        <div class="talisman-wrap">
-          <svg id="fource-talisman" viewBox="0 0 320 320">
+        <div class="viz-box">
+          <svg id="fource-talisman" viewBox="0 0 320 320" style="max-width:320px;">
             <ellipse id="el-mandorla" class="t-elem" cx="160" cy="160" rx="85" ry="135" onclick="selectTalismanStep(3)" />
             <g id="el-crescents" class="t-elem" onclick="selectTalismanStep(4)">
               <path d="M 65 80 A 90 90 0 0 0 65 240 A 72 90 0 0 1 65 80 Z" />
@@ -369,7 +362,7 @@
     </div>
   </section>
 
-  <!-- TAB 3: LOCAL-GLOBAL COHERENCE CARD -->
+  <!-- TAB 3: LOCAL-GLOBAL COHERENCE CARD + ADELIC RADAR -->
   <section id="tab-lgc" class="tab">
     <div class="grid">
       <div class="card">
@@ -377,15 +370,20 @@
         <div id="sliders"></div>
       </div>
       <div class="card">
-        <h2>Global Survival Product (C<sub>F</sub>)</h2>
-        <div class="metric-big" id="cf-score">0.1481</div>
-        <div class="bar-wrap"><div class="bar-fill" id="cf-bar" style="width: 37%;"></div></div>
+        <h2>8-Lens Adelic Radar Web &amp; Survival Product</h2>
+        <div class="viz-box">
+          <svg id="radar-svg" viewBox="0 0 320 290" style="max-width:310px;"></svg>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;">
+          <span style="font-size:0.85rem;color:var(--muted);">Global Survival Product C<sub>F</sub>:</span>
+          <span class="metric-big" id="cf-score">0.1481</span>
+        </div>
         <div id="lgc-summary" class="output-box"></div>
       </div>
     </div>
   </section>
 
-  <!-- TAB 4: APOPHATIC SENSOR AUDIT -->
+  <!-- TAB 4: APOPHATIC SENSOR AUDIT + 3-TRACE OSCILLOSCOPE -->
   <section id="tab-sensor" class="tab">
     <div class="grid">
       <div class="card">
@@ -396,12 +394,15 @@
           <option value="signal">Injected Orthogonal Periodic Coupling</option>
         </select>
         <label>Sample Window (N)</label>
-        <input type="number" id="sensor-n" value="120" min="30" max="500">
+        <input type="number" id="sensor-n" value="120" min="40" max="300">
         <button class="action" onclick="runSensor()">Run Apophatic DSP Audit</button>
+        <div id="sensor-output" class="output-box">Click Run Apophatic DSP Audit...</div>
       </div>
       <div class="card">
-        <h2>Apophatic Residual Ledger Output</h2>
-        <div id="sensor-output" class="output-box">Click Run Apophatic DSP Audit...</div>
+        <h2>3-Trace Apophatic Oscilloscope (O &rarr; N<sub>o</sub> &rarr; Residual)</h2>
+        <div class="viz-box" style="margin-bottom:0;">
+          <canvas id="scope-canvas" width="540" height="330"></canvas>
+        </div>
       </div>
     </div>
   </section>
@@ -470,7 +471,7 @@
     btn.classList.add('active');
   }
 
-  // --- 1. FOURCE-A ENGINE ---
+  // --- 1. FOURCE-A ENGINE & VISUALIZERS ---
   function starOp(x, y, cfg) {
     const allowed = new Array(0, 2, 4);
     const vRaw = x.v + y.v;
@@ -487,6 +488,103 @@
     return { v: vStable, r: rProj, vRaw, rRaw, vProj, coh, dist, tree: `(${x.tree} * ${y.tree})` };
   }
 
+  function drawResidueClock(rActive, rRaw) {
+    const svg = document.getElementById('residue-clock');
+    const cx = 120, cy = 120, rad = 82;
+    const allowed = new Set([0, 2, 4]);
+    let html = `<circle cx="${cx}" cy="${cy}" r="${rad}" fill="none" stroke="#223047" stroke-width="2" />`;
+    html += `<circle cx="${cx}" cy="${cy}" r="4" fill="#8b9bb4" />`;
+
+    for (let k = 0; k < 6; k++) {
+      const ang = (k * 60 - 90) * Math.PI / 180;
+      const nx = cx + rad * Math.cos(ang);
+      const ny = cy + rad * Math.sin(ang);
+      const lx = cx + (rad + 22) * Math.cos(ang);
+      const ly = cy + (rad + 22) * Math.sin(ang) + 4;
+      const isAllowed = allowed.has(k);
+      const isActive = (k === rActive);
+      const fill = isActive ? '#fbbf24' : (isAllowed ? '#38bdf8' : '#1e293b');
+      const stroke = isActive ? '#fef08a' : (isAllowed ? '#7dd3fc' : '#475569');
+      const rNode = isActive ? 12 : 9;
+
+      if (isActive) {
+        html += `<line x1="${cx}" y1="${cy}" x2="${nx}" y2="${ny}" stroke="#fbbf24" stroke-width="2.5" />`;
+      }
+      html += `<circle cx="${nx}" cy="${ny}" r="${rNode}" fill="${fill}" stroke="${stroke}" stroke-width="2" />`;
+      html += `<text x="${lx}" y="${ly}" fill="${isAllowed ? '#e6edf7' : '#64748b'}" font-size="12" font-family="monospace" text-anchor="middle">${k}</text>`;
+    }
+    html += `<text x="${cx}" y="232" fill="#8b9bb4" font-size="10" font-family="monospace" text-anchor="middle">Active Residue: ${rActive} mod 6 (Raw: ${rRaw})</text>`;
+    svg.innerHTML = html;
+  }
+
+  function drawBasinPlot(cfg, xy, left, right) {
+    const canvas = document.getElementById('basin-canvas');
+    const ctx = canvas.getContext('2d');
+    const W = canvas.width, H = canvas.height;
+    ctx.clearRect(0, 0, W, H);
+
+    const allVals = [cfg.vmin, cfg.vmax, cfg.vtarget, xy.vRaw, xy.vProj, xy.v, left.v, right.v];
+    const minVal = Math.min(...allVals) - 2;
+    const maxVal = Math.max(...allVals) + 2;
+    const mapY = v => H - 28 - ((v - minVal) / (maxVal - minVal)) * (H - 52);
+
+    // Feasible band F(K)
+    const yTop = mapY(cfg.vmax), yBot = mapY(cfg.vmin);
+    ctx.fillStyle = 'rgba(56, 189, 248, 0.08)';
+    ctx.fillRect(45, yTop, W - 65, yBot - yTop);
+
+    // Bounds & Target lines
+    ctx.strokeStyle = '#334155';
+    ctx.setLineDash([4, 4]);
+    ctx.beginPath();
+    ctx.moveTo(45, yTop); ctx.lineTo(W - 20, yTop);
+    ctx.moveTo(45, yBot); ctx.lineTo(W - 20, yBot);
+    ctx.stroke();
+
+    const yTarg = mapY(cfg.vtarget);
+    ctx.strokeStyle = '#34d399';
+    ctx.beginPath();
+    ctx.moveTo(45, yTarg); ctx.lineTo(W - 20, yTarg);
+    ctx.stroke();
+    ctx.setLineDash([]);
+
+    ctx.fillStyle = '#8b9bb4';
+    ctx.font = '11px monospace';
+    ctx.fillText(`max:${cfg.vmax}`, 4, yTop + 4);
+    ctx.fillText(`min:${cfg.vmin}`, 4, yBot + 4);
+    ctx.fillStyle = '#34d399';
+    ctx.fillText(`trg:${cfg.vtarget}`, 4, yTarg + 4);
+
+    // Plot 3-stage trajectory for X *_K Y
+    const xs =;
+    const ys = [mapY(xy.vRaw), mapY(xy.vProj), mapY(xy.v)];
+    ctx.strokeStyle = '#38bdf8';
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.moveTo(xs[0], ys[0]);
+    ctx.lineTo(xs[1], ys[1]);
+    ctx.lineTo(xs[2], ys[2]);
+    ctx.stroke();
+
+    const labels = [`Couple (${xy.vRaw.toFixed(1)})`, `Pi_K (${xy.vProj.toFixed(1)})`, `R (${xy.v.toFixed(1)})`];
+    const colors = ['#f87171', '#fbbf24', '#38bdf8'];
+    xs.forEach((px, i) => {
+      ctx.fillStyle = colors[i];
+      ctx.beginPath(); ctx.arc(px, ys[i], 5, 0, Math.PI * 2); ctx.fill();
+      ctx.fillText(labels[i], px - 24, ys[i] - 9);
+    });
+
+    // Compare Left vs Right associativity endpoints on right side
+    const lx = 395, rx = 475;
+    const ly = mapY(left.v), ry = mapY(right.v);
+    ctx.fillStyle = '#a78bfa';
+    ctx.beginPath(); ctx.arc(lx, ly, 6, 0, Math.PI * 2); ctx.fill();
+    ctx.fillText(`(X*Y)*Z: ${left.v.toFixed(2)}`, lx - 32, ly - 10);
+
+    ctx.fillStyle = '#fbbf24';
+    ctx.beginPath(); ctx.arc(rx, ry, 6, 0, Math.PI * 2); ctx.fill();
+    ctx.fillText(`X*(Y*Z): ${right.v.toFixed(2)}`, rx - 32, ry + 18);
+  }
   async function runAlgebra() {
     const cfg = {
       vmin: parseFloat(document.getElementById('vmin').value),
@@ -527,6 +625,9 @@
       `  -> Final v = ${right.v.toFixed(4)}, r = ${right.r}, C = ${right.coh.toFixed(4)}\n\n` +
       `Associativity Gap |v_L - v_R| = ${diff.toFixed(4)} (${diff > 1e-6 ? 'Order-Dependent (Confirmed)' : 'Equal'})`;
 
+    drawResidueClock(xy.r, xy.rRaw);
+    drawBasinPlot(cfg, xy, left, right);
+
     await updateProvenance({
       module: "fource_a_pipeline",
       pairwise: { tree: xy.tree, v: +xy.v.toFixed(4), r: xy.r, coherence: +xy.coh.toFixed(4) },
@@ -559,21 +660,51 @@
   }
 
   function stepTalismanForward() {
-    const next = currentTalismanStep >= 8 ? 1 : currentTalismanStep + 1;
-    selectTalismanStep(next);
+    selectTalismanStep(currentTalismanStep >= 8 ? 1 : currentTalismanStep + 1);
   }
-  // --- 3. LGC-002 SCORER ---
+
+  // --- 3. LGC-002 SCORER & ADELIC RADAR ---
   const lenses = [
-    { id: 'C_inf', name: 'A. Real / Continuous', val: 0.80 },
-    { id: 'C_mod', name: 'B. Modular / Residue', val: 0.90 },
-    { id: 'C_val', name: 'C. Valuation / Depth', val: 0.78 },
-    { id: 'C_G',   name: 'D. Symmetry / Galois', val: 0.72 },
-    { id: 'C_R',   name: 'E. Reciprocity / Bridge', val: 0.88 },
-    { id: 'C_S',   name: 'F. Spectral / Signature', val: 0.75 },
-    { id: 'C_ctr', name: 'G. Contradiction', val: 0.88 },
-    { id: 'C_T',   name: 'H. Provenance / Trust', val: 0.55 }
+    { id: 'C_inf', short: 'C_\u221e', name: 'A. Real / Continuous', val: 0.80 },
+    { id: 'C_mod', short: 'C_mod', name: 'B. Modular / Residue', val: 0.90 },
+    { id: 'C_val', short: 'C_val', name: 'C. Valuation / Depth', val: 0.78 },
+    { id: 'C_G',   short: 'C_G',   name: 'D. Symmetry / Galois', val: 0.72 },
+    { id: 'C_R',   short: 'C_R',   name: 'E. Reciprocity / Bridge', val: 0.88 },
+    { id: 'C_S',   short: 'C_S',   name: 'F. Spectral / Signature', val: 0.75 },
+    { id: 'C_ctr', short: 'C_ctr', name: 'G. Contradiction', val: 0.88 },
+    { id: 'C_T',   short: 'C_T',   name: 'H. Provenance / Trust', val: 0.55 }
   ];
 
+  function drawAdelicRadar(prod) {
+    const svg = document.getElementById('radar-svg');
+    const cx = 160, cy = 145, maxR = 102;
+    let html = '';
+
+    // Concentric rings (0.25, 0.50, 0.75, 1.00)
+    [0.25, 0.50, 0.75, 1.0].forEach(rFrac => {
+      html += `<circle cx="${cx}" cy="${cy}" r="${maxR * rFrac}" fill="none" stroke="#1e293b" stroke-width="1" />`;
+    });
+
+    const pts = [];
+    lenses.forEach((l, i) => {
+      const ang = (i * 45 - 90) * Math.PI / 180;
+      const xEnd = cx + maxR * Math.cos(ang);
+      const yEnd = cy + maxR * Math.sin(ang);
+      html += `<line x1="${cx}" y1="${cy}" x2="${xEnd}" y2="${yEnd}" stroke="#1e293b" stroke-width="1" />`;
+
+      const lx = cx + (maxR + 22) * Math.cos(ang);
+      const ly = cy + (maxR + 22) * Math.sin(ang) + 4;
+      html += `<text x="${lx}" y="${ly}" fill="#8b9bb4" font-size="11" font-family="monospace" text-anchor="middle">${l.short}</text>`;
+
+      const px = cx + (maxR * l.val) * Math.cos(ang);
+      const py = cy + (maxR * l.val) * Math.sin(ang);
+      pts.push(`${px.toFixed(1)},${py.toFixed(1)}`);
+    });
+
+    const polyColor = prod >= 0.25 ? '#34d399' : (prod >= 0.05 ? '#38bdf8' : '#f87171');
+    html += `<polygon points="${pts.join(' ')}" fill="${polyColor}" fill-opacity="0.22" stroke="${polyColor}" stroke-width="2.5" />`;
+    svg.innerHTML = html;
+  }
   function initLGC() {
     const wrap = document.getElementById('sliders');
     lenses.forEach((l, idx) => {
@@ -602,7 +733,7 @@
     const mean = sum / lenses.length;
     const dist = -Math.log(prod + 0.01);
     document.getElementById('cf-score').textContent = prod.toFixed(4);
-    document.getElementById('cf-bar').style.width = Math.min(100, prod * 250) + '%';
+    drawAdelicRadar(prod);
 
     let status = 'Quarantine / Compost (< 0.05)';
     if (prod >= 0.80) status = 'Very Strong Global Coherence';
@@ -621,24 +752,74 @@
     }
   }
 
-  // --- 4. APOPHATIC SENSOR AUDIT ---
+  // --- 4. APOPHATIC SENSOR AUDIT & 3-TRACE OSCILLOSCOPE ---
+  function drawOscilloscope(traces, tau) {
+    const canvas = document.getElementById('scope-canvas');
+    const ctx = canvas.getContext('2d');
+    const W = canvas.width, H = canvas.height;
+    ctx.clearRect(0, 0, W, H);
+
+    const bands = [
+      { key: 'obs', label: '1. Observed Witness Signal O(t)', color: '#38bdf8', y0: 55, scale: 85 },
+      { key: 'env', label: '2. Environmental Floor N_o(t) [Red = Gated Spike]', color: '#fbbf24', y0: 165, scale: 85 },
+      { key: 'res', label: '3. Apophatic Residual (O - N_o) vs +/- tau', color: '#34d399', y0: 275, scale: 260 }
+    ];
+
+    bands.forEach(b => {
+      ctx.strokeStyle = '#1e293b';
+      ctx.beginPath(); ctx.moveTo(10, b.y0); ctx.lineTo(W - 10, b.y0); ctx.stroke();
+      ctx.fillStyle = b.color;
+      ctx.font = '11px monospace';
+      ctx.fillText(b.label, 12, b.y0 - 36);
+
+      ctx.strokeStyle = b.color;
+      ctx.lineWidth = 1.8;
+      ctx.beginPath();
+      traces.forEach((pt, idx) => {
+        const px = 12 + (idx / Math.max(1, traces.length - 1)) * (W - 24);
+        const py = b.y0 - pt[b.key] * b.scale;
+        if (idx === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+      });
+      ctx.stroke();
+    });
+
+    // Draw +/- tau threshold rails on Residual band
+    const railTop = 275 - tau * 260;
+    const railBot = 275 + tau * 260;
+    ctx.strokeStyle = '#f87171';
+    ctx.setLineDash([4, 4]);
+    ctx.beginPath();
+    ctx.moveTo(10, railTop); ctx.lineTo(W - 10, railTop);
+    ctx.moveTo(10, railBot); ctx.lineTo(W - 10, railBot);
+    ctx.stroke();
+    ctx.setLineDash([]);
+  }
+
   async function runSensor() {
     const mode = document.getElementById('sensor-mode').value;
     const N = parseInt(document.getElementById('sensor-n').value);
     const inject = mode === 'signal';
     let valid = 0, rejected = 0, resSum = 0;
+    const traces = [];
 
     for (let t = 0; t < N; t++) {
       let vib = Math.abs(0.05 + 0.04 * Math.sin(t * 1.7));
       let breath = Math.abs(0.06 + 0.04 * Math.cos(t * 1.3));
       if (t % 45 === 22) vib += 0.25;
-      if (vib > 0.15 || breath > 0.15) { rejected++; continue; }
+      const envSum = 1.8 * vib + 1.4 * breath;
+      const gated = (vib > 0.15 || breath > 0.15);
+
       const trueSig = inject ? 0.08 * Math.sin(2 * Math.PI * t / 20) : 0.0;
       const noise = 0.012 * Math.sin(t * 7.1);
-      const observed = 1.8 * vib + 1.4 * breath + noise + trueSig;
-      resSum += Math.abs(observed - (1.8 * vib + 1.4 * breath));
+      const observed = envSum + noise + trueSig;
+      const signedRes = gated ? 0.0 : (observed - envSum);
+
+      traces.push({ obs: observed, env: envSum, res: signedRes });
+      if (gated) { rejected++; continue; }
+      resSum += Math.abs(signedRes);
       valid++;
     }
+
     const meanRes = resSum / Math.max(1, valid);
     const tau = 0.035;
     const pass = meanRes > tau;
@@ -653,6 +834,7 @@
       `----------------------------------------\n` +
       `Tier Verdict:              ${verdict}`;
 
+    drawOscilloscope(traces, tau);
     await updateProvenance({ module: "apophatic_sensor_audit", mode, N, mean_residual: +meanRes.toFixed(5), verdict });
   }
 
@@ -694,6 +876,7 @@
 
   initLGC();
   runAlgebra();
+  runSensor();
 </script>
 </body>
 </html>
