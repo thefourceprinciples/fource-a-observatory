@@ -556,7 +556,7 @@
     ctx.fillText(`trg:${cfg.vtarget}`, 4, yTarg + 4);
 
     // Plot 3-stage trajectory for X *_K Y
-    const xs =;
+    const xs = new Array(105, 220, 335);
     const ys = [mapY(xy.vRaw), mapY(xy.vProj), mapY(xy.v)];
     ctx.strokeStyle = '#38bdf8';
     ctx.lineWidth = 2.5;
