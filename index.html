@@ -315,6 +315,8 @@
       <div class="card">
         <h2>Local Coherence Lenses (0.00 &ndash; 1.00)</h2>
         <div id="sliders"></div>
+     <input type="file" id="lgc-json-file" accept=".json,application/json" style="display:none" onchange="importDelta19JSON(event)" />
+     <button class="secondary" onclick="document.getElementById('lgc-json-file').click()">Import Δ19 Phase-Lock JSON (Fource-MD)</button>
       </div>
       <div class="card">
         <h2>8-Lens Adelic Radar Web &amp; Survival Product</h2>
@@ -854,6 +856,40 @@
     document.getElementById('iching-output').textContent =
       `Lines: [${lines.join(', ')}]\nPrimary (Z_2)^6: ${pBits.join('')} (Index ${pIdx}/63)\nRelating (Z_2)^6: ${rBits.join('')} (Index ${rIdx}/63)`;
     await updateProvenance({ module: "iching_oracle", lines, primary: pBits.join(''), relating: rBits.join('') });
+  }
+  function importDelta19JSON(evt) {
+    const file = evt.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = async function(e) {
+      try {
+        const data = JSON.parse(e.target.result);
+        const m = data.metrics || data;
+        const updates = { C_inf: m.C_inf, C_mod: m.C_mod, C_R: m.C_R };
+        let applied = 0;
+
+        lenses.forEach((lens, idx) => {
+          if (typeof updates[lens.id] === 'number' && !Number.isNaN(updates[lens.id])) {
+            const clamped = Math.max(0, Math.min(1, updates[lens.id]));
+            lens.val = clamped;
+            const allSliders = document.querySelectorAll('#sliders input[type="range"]');
+            if (allSliders[idx]) allSliders[idx].value = clamped;
+            const valSpan = document.getElementById('val-' + idx);
+            if (valSpan) valSpan.textContent = clamped.toFixed(2);
+            applied++;
+          }
+        });
+        if (applied === 0) {
+          alert('No compatible LGC-002 keys (C_inf, C_mod, C_R) found in this JSON.');
+          return;
+        }
+        await calcLGC(true);
+        document.getElementById('lgc-summary').textContent += `\n[IMPORTED Δ19 TELEMETRY] Regime: ${m.regime || 'SYNCED'} | r_α: ${m.r_alpha ?? 'N/A'}`;
+      } catch (err) {
+        alert('Invalid JSON file: ' + err.message);
+      }
+    };
+    reader.readAsText(file);
   }
 
   initLGC();
