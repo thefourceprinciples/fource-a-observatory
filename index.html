@@ -384,21 +384,40 @@
     </div>
   </section>
 
-  <!-- TAB 4: APOPHATIC SENSOR AUDIT + 3-TRACE OSCILLOSCOPE -->
+    <!-- TAB 4: APOPHATIC SENSOR AUDIT + REAL CSV PARSER -->
   <section id="tab-sensor" class="tab">
     <div class="grid">
       <div class="card">
-        <h2>Apophatic Subtraction &amp; Gate Controls</h2>
-        <label>Signal Mode</label>
-        <select id="sensor-mode">
-          <option value="null">Null Run (Ordinary Environmental Noise Only)</option>
-          <option value="signal">Injected Orthogonal Periodic Coupling</option>
+        <h2>Apophatic Subtraction &amp; Real CSV Upload</h2>
+        <label>Data Source Mode</label>
+        <select id="sensor-mode" onchange="toggleSensorSource()">
+          <option value="null">Simulated: Null Run (Ordinary Noise Only)</option>
+          <option value="signal">Simulated: Injected Orthogonal Coupling</option>
+          <option value="csv">Real Data: Upload Sensor CSV File</option>
         </select>
-        <label>Sample Window (N)</label>
-        <input type="number" id="sensor-n" value="120" min="40" max="300">
-        <button class="action" onclick="runSensor()">Run Apophatic DSP Audit</button>
+
+        <div id="sim-controls">
+          <label>Simulated Sample Window (N)</label>
+          <input type="number" id="sensor-n" value="120" min="40" max="500">
+        </div>
+
+        <div id="csv-controls" style="display:none;margin-top:0.65rem;padding:0.75rem;border:1px dashed var(--accent);border-radius:6px;background:var(--panel-alt);">
+          <label style="margin-top:0;">Select .CSV File (Header Row Required)</label>
+          <input type="file" id="csv-file" accept=".csv,text/csv" onchange="handleCSVUpload(event)" style="margin-top:0.35rem;font-size:0.82rem;color:var(--text);">
+          <div class="row">
+            <div><label>Target Witness (O)</label><select id="col-obs"></select></div>
+            <div><label>Control 1 (N<sub>1</sub>)</label><select id="col-c1"></select></div>
+            <div><label>Control 2 (N<sub>2</sub>)</label><select id="col-c2"></select></div>
+          </div>
+          <label>Artifact Spike Gate (Z-Score Cutoff)</label>
+          <input type="number" id="z-gate" value="3.0" min="1.5" max="10" step="0.5">
+          <button class="secondary" type="button" onclick="downloadSampleCSV()">Download Sample Sensor CSV</button>
+        </div>
+
+        <button class="action" onclick="runSensor()">Run Apophatic DSP Audit &amp; Stamp</button>
         <div id="sensor-output" class="output-box">Click Run Apophatic DSP Audit...</div>
       </div>
+
       <div class="card">
         <h2>3-Trace Apophatic Oscilloscope (O &rarr; N<sub>o</sub> &rarr; Residual)</h2>
         <div class="viz-box" style="margin-bottom:0;">
