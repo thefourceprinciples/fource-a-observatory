@@ -8,7 +8,7 @@
 
 ## Live Application
 
-* **Live Observatory Dashboard:** [((https://thefourceprinciples.github.io/fource-a-observatory/))]
+* **Live Observatory Dashboard:** [https://thefourceprinciples.github.io/fource-a-observatory/]
 
 ---
 
