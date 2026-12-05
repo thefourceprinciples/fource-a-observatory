@@ -6,13 +6,9 @@
 
 ---
 
-## Live Applications & Ecosystem Links
+## Live Application
 
-* **Live Observatory Dashboard:** [Launch `fource-a-observatory`](https://github.io)
-* **1-Click Ring Pack Mounts in [Oracle Astrolabe](https://github.io):**
-  * [Mount `Fource-A v0.1` Ring Pack on Astrolabe](https://github.io)
-  * [Mount `Jungian Typology & Complexes` Ring Pack on Astrolabe](https://github.io)
-  * [Mount `Second Temple Watchers & Oracles` Ring Pack on Astrolabe](https://github.io)
+* **Live Observatory Dashboard:** [Launch `fource-a-observatory`]([https://github.io](https://thefourceprinciples.github.io/fource-a-observatory/))
 
 ---
 
