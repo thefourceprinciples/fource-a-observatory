@@ -1,0 +1,71 @@
+{
+  "pack_name": "Fource-A v0.1 — Coherence-Under-Constraint (CUC) Ring Pack",
+  "category": "Fource-A v0.1 · Formal Algebra & Signal Auditing",
+  "epistemic_note": "Formal modeling and decision-auditing grammar; quarantined from unverified physical-force claims.",
+  "spec_version": "fource-a-v0.1",
+  "entries": [
+    {
+      "term": "1. Center Equilibrium · Identity State (1_X)",
+      "source": "Fource-A v0.1 §1–2 · Talisman Center Circle",
+      "teaching": "Before evaluating any external signal, decision, or emotional trigger, establish a zero-noise reference baseline (v = v_target, distortion E = 0). Clarity requires a calm starting frame.",
+      "practice_prompt": "Pause and establish your baseline: what does a calm, unpressured state look like before you engage this decision?",
+      "tmr_cue": "Hold the center. Establish zero-noise equilibrium first."
+    },
+    {
+      "term": "2. State Encoding · Diamond Compression (x ∈ X)",
+      "source": "Fource-A v0.1 §1 · Talisman Diamond",
+      "teaching": "Vague intentions produce scattered outcomes. Compress diffuse thoughts, goals, or observations into a clear, bounded state vector with explicit parameters.",
+      "practice_prompt": "How can you summarize your core question or objective in one concrete, falsifiable sentence?",
+      "tmr_cue": "Shape the signal. Compress scattered attention into clear form."
+    },
+    {
+      "term": "3. Constraint Regime · Boundary Set F(K)",
+      "source": "Fource-A v0.1 §3 · Talisman Mandorla / Halo",
+      "teaching": "Every healthy system operates inside explicit physical, ethical, and resource guardrails F(K). Boundaries do not restrict insight—they prevent distortion and wishful thinking.",
+      "practice_prompt": "What are the non-negotiable constraints (time, budget, ethics, or physical limits) this decision must obey?",
+      "tmr_cue": "Hold the boundary. Do not claim more than the field can hold."
+    },
+    {
+      "term": "4. Thresholded Compatibility (x ≈_{τ,K} y)",
+      "source": "Fource-A v0.1 §4 · Crescents & Upper Triangle",
+      "teaching": "Classical equality (x = y) is too brittle for real life. Fource-A tests thresholded compatibility: do two ideas, people, or signals align above threshold τ without forcing a false match?",
+      "practice_prompt": "Where do your goals and current reality genuinely align—and where are you trying to force compatibility below threshold?",
+      "tmr_cue": "Let polarity become relation; clarify the vector before acting."
+    },
+    {
+      "term": "5. Cross-Scale Transduction · Vertical Axis (T_↕)",
+      "source": "Apophatic Subspace Theurgy §7 · Talisman Vertical Axis",
+      "teaching": "Abstract principles only matter when translated downward into concrete action, and raw physical feedback only teaches when lifted upward into honest reflection.",
+      "practice_prompt": "How does your abstract principle translate into one physical behavior today—and what is real-world feedback telling you back?",
+      "tmr_cue": "Above enters below; below returns above."
+    },
+    {
+      "term": "6. Non-Coercive Coupling · Horizontal Axis (x ⊗ y)",
+      "source": "Fource-A v0.1 §5.1 · Talisman Horizontal Axis",
+      "teaching": "When two states interact (x ⊗ y), phase or modular mismatch naturally down-weights noisy interference (e^{-λ|Δφ|}). Effective collaboration couples without brute force.",
+      "practice_prompt": "How can you engage the other person or problem right now without forcing, rushing, or escalating noise?",
+      "tmr_cue": "Couple without force; let alignment carry the weight."
+    },
+    {
+      "term": "7. Constraint Projection & Repair · Π_K(x ⊗ y)",
+      "source": "Fource-A v0.1 §5.2 · Talisman Lower Triangle",
+      "teaching": "Raw interactions frequently overshoot safe boundaries. Rather than crashing, projection Π_K clips excess volatility back onto the nearest valid boundary and logs the distortion energy.",
+      "practice_prompt": "Where has your current plan or reaction overshot healthy limits—and what is the cleanest boundary repair right now?",
+      "tmr_cue": "Let matter answer lawfully; repair out-of-bounds excess immediately."
+    },
+    {
+      "term": "8. Apophatic Subtraction · Residual Clearing (O - N_o)",
+      "source": "Apophatic Subspace Theurgy §2.1 & §4.3",
+      "teaching": "Before attributing significance to any surprising coincidence or sensation, subtract ordinary causes, environmental noise, and confirmation bias. Only what survives clearing earns attention.",
+      "practice_prompt": "What ordinary explanations, stress triggers, or biases could fully explain what you are noticing right now?",
+      "tmr_cue": "Clear the false field. Subtract noise before assigning meaning."
+    },
+    {
+      "term": "9. Basin Stabilization & Local-Global Patching (R & C_F)",
+      "source": "Fource-A v0.1 §5.3 & LGC-002 Survival Product",
+      "teaching": "Coherence is a survival product across multiple lenses, not a single-frame average. Settle the repaired state into a stable attractor basin R and verify that all lenses patch globally.",
+      "practice_prompt": "Which single weak lens (blind spot) could collapse your entire plan if left unaddressed, and how do you settle back to center?",
+      "tmr_cue": "Return clean. Patch the local coherences and seal the record."
+    }
+  ]
+}
