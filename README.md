@@ -8,7 +8,7 @@
 
 ## Live Application
 
-* **Live Observatory Dashboard:** [Launch `fource-a-observatory`]((https://thefourceprinciples.github.io/fource-a-observatory/))
+* **Live Observatory Dashboard:** [((https://thefourceprinciples.github.io/fource-a-observatory/))]
 
 ---
 
