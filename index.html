@@ -36,17 +36,8 @@
       align-items: center;
       gap: 1rem;
     }
-    header h1 {
-      margin: 0;
-      font-size: 1.28rem;
-      letter-spacing: 0.04em;
-      color: var(--accent);
-    }
-    header p {
-      margin: 0.2rem 0 0;
-      font-size: 0.83rem;
-      color: var(--muted);
-    }
+    header h1 { margin: 0; font-size: 1.28rem; letter-spacing: 0.04em; color: var(--accent); }
+    header p { margin: 0.2rem 0 0; font-size: 0.83rem; color: var(--muted); }
     .provenance-bar {
       background: #06090f;
       border-bottom: 1px solid var(--border);
@@ -97,24 +88,11 @@
       border-color: var(--accent);
       color: var(--text);
     }
-    main {
-      max-width: 1200px;
-      margin: 1.5rem auto;
-      padding: 0 1.5rem 3rem;
-    }
+    main { max-width: 1200px; margin: 1.5rem auto; padding: 0 1.5rem 3rem; }
     .tab { display: none; }
     .tab.active { display: block; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
-      gap: 1.25rem;
-    }
-    .card {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.2rem;
-    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 1.25rem; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 1.2rem; }
     .card h2 {
       margin: 0 0 0.75rem;
       font-size: 1rem;
@@ -122,12 +100,7 @@
       border-bottom: 1px solid var(--border);
       padding-bottom: 0.45rem;
     }
-    label {
-      display: block;
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-top: 0.6rem;
-    }
+    label { display: block; font-size: 0.8rem; color: var(--muted); margin-top: 0.6rem; }
     input[type="number"], input[type="range"], select {
       width: 100%;
       margin-top: 0.25rem;
@@ -188,33 +161,12 @@
       justify-content: center;
       margin-bottom: 0.85rem;
     }
-    canvas {
-      width: 100%;
-      height: auto;
-      display: block;
-      border-radius: 4px;
-    }
-    .metric-big {
-      font-size: 1.7rem;
-      font-weight: 700;
-      color: var(--good);
-    }
-    .slider-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.65rem;
-      margin-top: 0.45rem;
-    }
+    canvas { width: 100%; height: auto; display: block; border-radius: 4px; }
+    .metric-big { font-size: 1.7rem; font-weight: 700; color: var(--good); }
+    .slider-row { display: flex; align-items: center; justify-content: space-between; gap: 0.65rem; margin-top: 0.45rem; }
     .slider-row span.lbl { font-size: 0.81rem; min-width: 150px; }
     .slider-row span.val { font-family: monospace; font-size: 0.83rem; color: var(--accent); min-width: 38px; text-align: right; }
-    .t-elem {
-      stroke: #334155;
-      stroke-width: 2;
-      fill: rgba(56, 189, 248, 0.03);
-      transition: all 0.25s ease;
-      cursor: pointer;
-    }
+    .t-elem { stroke: #334155; stroke-width: 2; fill: rgba(56, 189, 248, 0.03); transition: all 0.25s ease; cursor: pointer; }
     .t-elem:hover { stroke: var(--accent); }
     .t-elem.lit {
       stroke: var(--gold);
@@ -224,25 +176,17 @@
     }
     .step-list { list-style: none; padding: 0; margin: 0; }
     .step-list li {
-      padding: 0.5rem 0.7rem;
+      padding: 0.48rem 0.7rem;
       border: 1px solid var(--border);
       border-radius: 6px;
-      margin-bottom: 0.42rem;
-      font-size: 0.82rem;
+      margin-bottom: 0.4rem;
+      font-size: 0.81rem;
       cursor: pointer;
       background: var(--panel-alt);
     }
-    .step-list li.active-step {
-      border-color: var(--gold);
-      background: rgba(251, 191, 36, 0.1);
-    }
+    .step-list li.active-step { border-color: var(--gold); background: rgba(251, 191, 36, 0.1); }
     .step-list li strong { color: var(--gold); }
-    .step-list li span.op {
-      float: right;
-      font-family: monospace;
-      color: var(--accent);
-      font-size: 0.77rem;
-    }
+    .step-list li span.op { float: right; font-family: monospace; color: var(--accent); font-size: 0.76rem; }
   </style>
 </head>
 <body>
@@ -250,7 +194,7 @@
 <header>
   <div>
     <h1>FOURCE-A v0.1 // CUC VISUAL OBSERVATORY</h1>
-    <p>Compose (&otimes;) &rarr; Constrain (&Pi;<sub>K</sub>) &rarr; Stabilize (R) &bull; Attractor Telemetry &bull; Adelic Radar &bull; Apophatic DSP</p>
+    <p>Compose (&otimes;) &rarr; Constrain (&Pi;<sub>K</sub>) &rarr; Stabilize (R) &bull; Attractor Telemetry &bull; Adelic Radar &bull; Apophatic CSV DSP</p>
   </div>
   <span style="font-size:0.77rem;color:var(--gold);border:1px solid var(--gold);padding:0.28rem 0.68rem;border-radius:999px;">SPEC: fource-a-v0.1</span>
 </header>
@@ -267,7 +211,7 @@
   <button class="active" onclick="switchTab('algebra', this)">1. Fource-A &amp; Trajectory Plot</button>
   <button onclick="switchTab('talisman', this)">2. Talisman State Machine</button>
   <button onclick="switchTab('lgc', this)">3. LGC-002 Adelic Radar</button>
-  <button onclick="switchTab('sensor', this)">4. Apophatic Oscilloscope</button>
+  <button onclick="switchTab('sensor', this)">4. Apophatic CSV Oscilloscope</button>
   <button onclick="switchTab('divination', this)">5. Historical Oracles</button>
 </nav>
 <main>
@@ -319,7 +263,8 @@
       </div>
     </div>
   </section>
-  <!-- TAB 2: TALISMAN STATE MACHINE -->
+
+  <!-- TAB 2: TALISMAN STATE MACHINE (9-STEP COMPLETE) -->
   <section id="tab-talisman" class="tab">
     <div class="grid">
       <div class="card">
@@ -332,10 +277,10 @@
               <path d="M 255 80 A 90 90 0 0 1 255 240 A 72 90 0 0 0 255 80 Z" />
             </g>
             <polygon id="el-diamond" class="t-elem" points="160,40 280,160 160,280 40,160" onclick="selectTalismanStep(2)" />
-            <polygon id="el-upper" class="t-elem" points="160,40 245,160 75,160" onclick="selectTalismanStep(5)" />
-            <polygon id="el-lower" class="t-elem" points="75,160 245,160 160,280" onclick="selectTalismanStep(7)" />
+            <polygon id="el-upper" class="t-elem" points="160,40 245,160 75,160" onclick="selectTalismanStep(6)" />
+            <polygon id="el-lower" class="t-elem" points="75,160 245,160 160,280" onclick="selectTalismanStep(8)" />
             <line id="el-vertical" class="t-elem" x1="160" y1="20" x2="160" y2="300" onclick="selectTalismanStep(5)" />
-            <line id="el-horizontal" class="t-elem" x1="20" y1="160" x2="300" y2="160" onclick="selectTalismanStep(6)" />
+            <line id="el-horizontal" class="t-elem" x1="20" y1="160" x2="300" y2="160" onclick="selectTalismanStep(7)" />
             <circle id="el-center" class="t-elem lit" cx="160" cy="160" r="24" onclick="selectTalismanStep(1)" />
           </svg>
           <div style="margin-top:0.75rem;display:flex;gap:0.5rem;width:100%;">
@@ -346,7 +291,7 @@
       </div>
 
       <div class="card">
-        <h2>8-Step Ritual State-Machine Sequence</h2>
+        <h2>9-Step Ritual State-Machine Sequence</h2>
         <ul class="step-list" id="talisman-steps">
           <li id="st-1" class="active-step" onclick="selectTalismanStep(1)"><strong>1. Center Circle:</strong> "Hold the center." <span class="op">Identity 1_X</span></li>
           <li id="st-2" onclick="selectTalismanStep(2)"><strong>2. Diamond:</strong> "Shape the signal." <span class="op">Encode x &isin; X</span></li>
@@ -362,7 +307,6 @@
       </div>
     </div>
   </section>
-
   <!-- TAB 3: LOCAL-GLOBAL COHERENCE CARD + ADELIC RADAR -->
   <section id="tab-lgc" class="tab">
     <div class="grid">
@@ -384,7 +328,7 @@
     </div>
   </section>
 
-    <!-- TAB 4: APOPHATIC SENSOR AUDIT + REAL CSV PARSER -->
+  <!-- TAB 4: APOPHATIC SENSOR AUDIT + REAL CSV PARSER -->
   <section id="tab-sensor" class="tab">
     <div class="grid">
       <div class="card">
@@ -452,13 +396,8 @@
   let currentLedgerPayload = {};
   let currentProvenanceTag = "";
 
-  // --- WEB CRYPTO SHA-256 PROVENANCE BRIDGE ---
   async function updateProvenance(payload) {
-    currentLedgerPayload = {
-      spec: "fource-a-v0.1",
-      timestamp_utc: new Date().toISOString(),
-      ...payload
-    };
+    currentLedgerPayload = { spec: "fource-a-v0.1", timestamp_utc: new Date().toISOString(), ...payload };
     const canonical = JSON.stringify(currentLedgerPayload);
     const msgBuffer = new TextEncoder().encode(canonical);
     const hashBuffer = await crypto.subtle.digest("SHA-256", msgBuffer);
@@ -491,7 +430,6 @@
     btn.classList.add('active');
   }
 
-  // --- 1. FOURCE-A ENGINE & VISUALIZERS ---
   function starOp(x, y, cfg) {
     const allowed = new Array(0, 2, 4);
     const vRaw = x.v + y.v;
@@ -511,7 +449,7 @@
   function drawResidueClock(rActive, rRaw) {
     const svg = document.getElementById('residue-clock');
     const cx = 120, cy = 120, rad = 82;
-    const allowed = new Set([0, 2, 4]);
+    const allowed = new Set(new Array(0, 2, 4));
     let html = `<circle cx="${cx}" cy="${cy}" r="${rad}" fill="none" stroke="#223047" stroke-width="2" />`;
     html += `<circle cx="${cx}" cy="${cy}" r="4" fill="#8b9bb4" />`;
 
@@ -527,9 +465,7 @@
       const stroke = isActive ? '#fef08a' : (isAllowed ? '#7dd3fc' : '#475569');
       const rNode = isActive ? 12 : 9;
 
-      if (isActive) {
-        html += `<line x1="${cx}" y1="${cy}" x2="${nx}" y2="${ny}" stroke="#fbbf24" stroke-width="2.5" />`;
-      }
+      if (isActive) html += `<line x1="${cx}" y1="${cy}" x2="${nx}" y2="${ny}" stroke="#fbbf24" stroke-width="2.5" />`;
       html += `<circle cx="${nx}" cy="${ny}" r="${rNode}" fill="${fill}" stroke="${stroke}" stroke-width="2" />`;
       html += `<text x="${lx}" y="${ly}" fill="${isAllowed ? '#e6edf7' : '#64748b'}" font-size="12" font-family="monospace" text-anchor="middle">${k}</text>`;
     }
@@ -543,17 +479,15 @@
     const W = canvas.width, H = canvas.height;
     ctx.clearRect(0, 0, W, H);
 
-    const allVals = [cfg.vmin, cfg.vmax, cfg.vtarget, xy.vRaw, xy.vProj, xy.v, left.v, right.v];
+    const allVals = new Array(cfg.vmin, cfg.vmax, cfg.vtarget, xy.vRaw, xy.vProj, xy.v, left.v, right.v);
     const minVal = Math.min(...allVals) - 2;
     const maxVal = Math.max(...allVals) + 2;
     const mapY = v => H - 28 - ((v - minVal) / (maxVal - minVal)) * (H - 52);
 
-    // Feasible band F(K)
     const yTop = mapY(cfg.vmax), yBot = mapY(cfg.vmin);
     ctx.fillStyle = 'rgba(56, 189, 248, 0.08)';
     ctx.fillRect(45, yTop, W - 65, yBot - yTop);
 
-    // Bounds & Target lines
     ctx.strokeStyle = '#334155';
     ctx.setLineDash([4, 4]);
     ctx.beginPath();
@@ -575,26 +509,22 @@
     ctx.fillStyle = '#34d399';
     ctx.fillText(`trg:${cfg.vtarget}`, 4, yTarg + 4);
 
-    // Plot 3-stage trajectory for X *_K Y
     const xs = new Array(105, 220, 335);
-    const ys = [mapY(xy.vRaw), mapY(xy.vProj), mapY(xy.v)];
+    const ys = new Array(mapY(xy.vRaw), mapY(xy.vProj), mapY(xy.v));
     ctx.strokeStyle = '#38bdf8';
     ctx.lineWidth = 2.5;
     ctx.beginPath();
-    ctx.moveTo(xs[0], ys[0]);
-    ctx.lineTo(xs[1], ys[1]);
-    ctx.lineTo(xs[2], ys[2]);
+    ctx.moveTo(xs[0], ys[0]); ctx.lineTo(xs[1], ys[1]); ctx.lineTo(xs[2], ys[2]);
     ctx.stroke();
 
-    const labels = [`Couple (${xy.vRaw.toFixed(1)})`, `Pi_K (${xy.vProj.toFixed(1)})`, `R (${xy.v.toFixed(1)})`];
-    const colors = ['#f87171', '#fbbf24', '#38bdf8'];
+    const labels = new Array(`Couple (${xy.vRaw.toFixed(1)})`, `Pi_K (${xy.vProj.toFixed(1)})`, `R (${xy.v.toFixed(1)})`);
+    const colors = new Array('#f87171', '#fbbf24', '#38bdf8');
     xs.forEach((px, i) => {
       ctx.fillStyle = colors[i];
       ctx.beginPath(); ctx.arc(px, ys[i], 5, 0, Math.PI * 2); ctx.fill();
       ctx.fillText(labels[i], px - 24, ys[i] - 9);
     });
 
-    // Compare Left vs Right associativity endpoints on right side
     const lx = 395, rx = 475;
     const ly = mapY(left.v), ry = mapY(right.v);
     ctx.fillStyle = '#a78bfa';
@@ -655,17 +585,17 @@
     });
   }
 
-  // --- 2. TALISMAN STATE MACHINE ---
   let currentTalismanStep = 1;
   const talismanMap = {
     1: { el: "el-center", desc: "Step 1 [Center Circle -> Identity 1_X]: Establishes zero-noise equilibrium baseline before introducing inputs." },
     2: { el: "el-diamond", desc: "Step 2 [Diamond -> Encode x in X]: Compresses scattered attention and breath into a structured state vector." },
     3: { el: "el-mandorla", desc: "Step 3 [Mandorla / Halo -> Regime F(K)]: Enforces boundary constraints and apophatic noise clearing." },
     4: { el: "el-crescents", desc: "Step 4 [Crescents -> align(x, y)]: Establishes dual awareness between operator state and witness without projection." },
-    5: { el: "el-upper", desc: "Step 5 [Upper Triangle -> Gate tau]: Checks whether compatibility coherence meets threshold tau before coupling." },
-    6: { el: "el-horizontal", desc: "Step 6 [Horizontal Axis -> Couple (x otimes y)]: Non-coercive interaction weighted by phase/residue alignment." },
-    7: { el: "el-lower", desc: "Step 7 [Lower Triangle -> Project Pi_K]: Evaluates material witness response strictly inside physical bounds." },
-    8: { el: "el-center", desc: "Step 8 [Return to Center -> Stabilize R]: Damps residual charge back to equilibrium and seals the ledger entry." }
+    5: { el: "el-vertical", desc: "Step 5 [Vertical Axis -> Transduce T_up/down]: Channels abstract intention into embodied coordinates and lifts physical feedback into awareness." },
+    6: { el: "el-upper", desc: "Step 6 [Upper Triangle -> Gate tau]: Checks whether compatibility coherence meets threshold tau before coupling." },
+    7: { el: "el-horizontal", desc: "Step 7 [Horizontal Axis -> Couple (x otimes y)]: Non-coercive lateral interaction weighted by phase/residue alignment." },
+    8: { el: "el-lower", desc: "Step 8 [Lower Triangle -> Project Pi_K]: Evaluates material witness response strictly inside physical bounds." },
+    9: { el: "el-center", desc: "Step 9 [Return to Center -> Stabilize R]: Damps residual charge back to equilibrium and seals the ledger entry." }
   };
 
   async function selectTalismanStep(step) {
@@ -680,11 +610,10 @@
   }
 
   function stepTalismanForward() {
-    selectTalismanStep(currentTalismanStep >= 8 ? 1 : currentTalismanStep + 1);
+    selectTalismanStep(currentTalismanStep >= 9 ? 1 : currentTalismanStep + 1);
   }
 
-  // --- 3. LGC-002 SCORER & ADELIC RADAR ---
-  const lenses = [
+  const lenses = new Array(
     { id: 'C_inf', short: 'C_\u221e', name: 'A. Real / Continuous', val: 0.80 },
     { id: 'C_mod', short: 'C_mod', name: 'B. Modular / Residue', val: 0.90 },
     { id: 'C_val', short: 'C_val', name: 'C. Valuation / Depth', val: 0.78 },
@@ -693,48 +622,36 @@
     { id: 'C_S',   short: 'C_S',   name: 'F. Spectral / Signature', val: 0.75 },
     { id: 'C_ctr', short: 'C_ctr', name: 'G. Contradiction', val: 0.88 },
     { id: 'C_T',   short: 'C_T',   name: 'H. Provenance / Trust', val: 0.55 }
-  ];
+  );
 
   function drawAdelicRadar(prod) {
     const svg = document.getElementById('radar-svg');
     const cx = 160, cy = 145, maxR = 102;
     let html = '';
-
-    // Concentric rings (0.25, 0.50, 0.75, 1.00)
-    [0.25, 0.50, 0.75, 1.0].forEach(rFrac => {
+    new Array(0.25, 0.50, 0.75, 1.0).forEach(rFrac => {
       html += `<circle cx="${cx}" cy="${cy}" r="${maxR * rFrac}" fill="none" stroke="#1e293b" stroke-width="1" />`;
     });
-
-    const pts = [];
+    const pts = new Array();
     lenses.forEach((l, i) => {
       const ang = (i * 45 - 90) * Math.PI / 180;
-      const xEnd = cx + maxR * Math.cos(ang);
-      const yEnd = cy + maxR * Math.sin(ang);
+      const xEnd = cx + maxR * Math.cos(ang), yEnd = cy + maxR * Math.sin(ang);
       html += `<line x1="${cx}" y1="${cy}" x2="${xEnd}" y2="${yEnd}" stroke="#1e293b" stroke-width="1" />`;
-
-      const lx = cx + (maxR + 22) * Math.cos(ang);
-      const ly = cy + (maxR + 22) * Math.sin(ang) + 4;
+      const lx = cx + (maxR + 22) * Math.cos(ang), ly = cy + (maxR + 22) * Math.sin(ang) + 4;
       html += `<text x="${lx}" y="${ly}" fill="#8b9bb4" font-size="11" font-family="monospace" text-anchor="middle">${l.short}</text>`;
-
-      const px = cx + (maxR * l.val) * Math.cos(ang);
-      const py = cy + (maxR * l.val) * Math.sin(ang);
+      const px = cx + (maxR * l.val) * Math.cos(ang), py = cy + (maxR * l.val) * Math.sin(ang);
       pts.push(`${px.toFixed(1)},${py.toFixed(1)}`);
     });
-
     const polyColor = prod >= 0.25 ? '#34d399' : (prod >= 0.05 ? '#38bdf8' : '#f87171');
     html += `<polygon points="${pts.join(' ')}" fill="${polyColor}" fill-opacity="0.22" stroke="${polyColor}" stroke-width="2.5" />`;
     svg.innerHTML = html;
   }
+
   function initLGC() {
     const wrap = document.getElementById('sliders');
     lenses.forEach((l, idx) => {
       const row = document.createElement('div');
       row.className = 'slider-row';
-      row.innerHTML = `
-        <span class="lbl">${l.name}</span>
-        <input type="range" min="0" max="1" step="0.01" value="${l.val}" oninput="updateLGC(${idx}, this.value)">
-        <span class="val" id="val-${idx}">${l.val.toFixed(2)}</span>
-      `;
+      row.innerHTML = `<span class="lbl">${l.name}</span><input type="range" min="0" max="1" step="0.01" value="${l.val}" oninput="updateLGC(${idx}, this.value)"><span class="val" id="val-${idx}">${l.val.toFixed(2)}</span>`;
       wrap.appendChild(row);
     });
     calcLGC(false);
@@ -750,51 +667,85 @@
     let prod = 1.0, sum = 0.0;
     const scoreObj = {};
     lenses.forEach(l => { prod *= l.val; sum += l.val; scoreObj[l.id] = l.val; });
-    const mean = sum / lenses.length;
-    const dist = -Math.log(prod + 0.01);
+    const mean = sum / lenses.length, dist = -Math.log(prod + 0.01);
     document.getElementById('cf-score').textContent = prod.toFixed(4);
     drawAdelicRadar(prod);
-
     let status = 'Quarantine / Compost (< 0.05)';
     if (prod >= 0.80) status = 'Very Strong Global Coherence';
     else if (prod >= 0.50) status = 'Strong (Needs Audit)';
     else if (prod >= 0.25) status = 'Partial / Branching';
     else if (prod >= 0.05) status = 'Candidate Seed (Strict Product Active)';
-
     document.getElementById('lgc-summary').textContent =
-      `Strict Survival Product C_F: ${prod.toFixed(4)}\n` +
-      `Operational Lens Mean:      ${mean.toFixed(4)}\n` +
-      `Distortion Energy E_F:      ${dist.toFixed(4)}\n` +
-      `Patch Verdict:              ${status}`;
+      `Strict Survival Product C_F: ${prod.toFixed(4)}\nOperational Lens Mean:      ${mean.toFixed(4)}\nDistortion Energy E_F:      ${dist.toFixed(4)}\nPatch Verdict:              ${status}`;
+    if (stamp) await updateProvenance({ module: "lgc_002_audit", scores: scoreObj, C_F: +prod.toFixed(4), verdict: status });
+  }
+  let parsedCSVRows = new Array();
+  let parsedCSVHeaders = new Array();
 
-    if (stamp) {
-      await updateProvenance({ module: "lgc_002_audit", scores: scoreObj, C_F: +prod.toFixed(4), verdict: status });
-    }
+  function toggleSensorSource() {
+    const mode = document.getElementById('sensor-mode').value;
+    document.getElementById('sim-controls').style.display = (mode === 'csv') ? 'none' : 'block';
+    document.getElementById('csv-controls').style.display = (mode === 'csv') ? 'block' : 'none';
   }
 
-  // --- 4. APOPHATIC SENSOR AUDIT & 3-TRACE OSCILLOSCOPE ---
+  function downloadSampleCSV() {
+    const rows = new Array('sample,witness_disp,table_accel,breath_flow');
+    for (let t = 0; t < 120; t++) {
+      const accel = +(0.05 + 0.03 * Math.sin(t * 0.4) + (t === 55 ? 0.35 : 0)).toFixed(5);
+      const breath = +(0.04 + 0.025 * Math.cos(t * 0.25)).toFixed(5);
+      const coupling = (t >= 70 && t <= 105) ? 0.055 * Math.sin(2 * Math.PI * t / 14) : 0;
+      const witness = +(1.6 * accel + 1.2 * breath + 0.008 * Math.sin(t * 2.9) + coupling).toFixed(5);
+      rows.push(`${t},${witness},${accel},${breath}`);
+    }
+    const blob = new Blob([rows.join('\n')], { type: 'text/csv' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url; a.download = 'fource_sample_sensor_log.csv'; a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  function handleCSVUpload(evt) {
+    const file = evt.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = function(e) {
+      const lines = e.target.result.split(/\r?\n/).map(l => l.trim()).filter(l => l.length > 0);
+      if (lines.length < 5) { alert('CSV needs a header row and at least 5 numeric rows.'); return; }
+      parsedCSVHeaders = lines[0].split(',').map(h => h.trim());
+      parsedCSVRows = new Array();
+      for (let i = 1; i < lines.length; i++) {
+        const parts = lines[i].split(',').map(v => parseFloat(v.trim()));
+        if (parts.length === parsedCSVHeaders.length && parts.every(n => !Number.isNaN(n))) parsedCSVRows.push(parts);
+      }
+      const selObs = document.getElementById('col-obs'), selC1 = document.getElementById('col-c1'), selC2 = document.getElementById('col-c2');
+      selObs.innerHTML = ''; selC1.innerHTML = ''; selC2.innerHTML = '<option value="-1">(None)</option>';
+      parsedCSVHeaders.forEach((h, idx) => {
+        selObs.innerHTML += `<option value="${idx}" ${idx === 1 ? 'selected' : ''}>${h}</option>`;
+        selC1.innerHTML += `<option value="${idx}" ${idx === 2 ? 'selected' : ''}>${h}</option>`;
+        selC2.innerHTML += `<option value="${idx}" ${idx === 3 ? 'selected' : ''}>${h}</option>`;
+      });
+      document.getElementById('sensor-output').textContent = `Loaded "${file.name}": ${parsedCSVRows.length} rows. Click Run Apophatic DSP Audit.`;
+    };
+    reader.readAsText(file);
+  }
+
   function drawOscilloscope(traces, tau) {
     const canvas = document.getElementById('scope-canvas');
     const ctx = canvas.getContext('2d');
     const W = canvas.width, H = canvas.height;
     ctx.clearRect(0, 0, W, H);
-
-    const bands = [
-      { key: 'obs', label: '1. Observed Witness Signal O(t)', color: '#38bdf8', y0: 55, scale: 85 },
-      { key: 'env', label: '2. Environmental Floor N_o(t) [Red = Gated Spike]', color: '#fbbf24', y0: 165, scale: 85 },
-      { key: 'res', label: '3. Apophatic Residual (O - N_o) vs +/- tau', color: '#34d399', y0: 275, scale: 260 }
-    ];
-
+    const maxObs = Math.max(0.01, ...traces.map(p => Math.abs(p.obs)));
+    const maxEnv = Math.max(0.01, ...traces.map(p => Math.abs(p.env)));
+    const maxRes = Math.max(tau * 1.6, ...traces.map(p => Math.abs(p.res)));
+    const bands = new Array(
+      { key: 'obs', label: '1. Observed Witness Signal O(t)', color: '#38bdf8', y0: 55, scale: 34 / maxObs },
+      { key: 'env', label: '2. Fitted Environmental Floor N_o(t)', color: '#fbbf24', y0: 165, scale: 34 / maxEnv },
+      { key: 'res', label: '3. Apophatic Residual (O - N_o) vs +/- tau', color: '#34d399', y0: 275, scale: 36 / maxRes }
+    );
     bands.forEach(b => {
-      ctx.strokeStyle = '#1e293b';
-      ctx.beginPath(); ctx.moveTo(10, b.y0); ctx.lineTo(W - 10, b.y0); ctx.stroke();
-      ctx.fillStyle = b.color;
-      ctx.font = '11px monospace';
-      ctx.fillText(b.label, 12, b.y0 - 36);
-
-      ctx.strokeStyle = b.color;
-      ctx.lineWidth = 1.8;
-      ctx.beginPath();
+      ctx.strokeStyle = '#1e293b'; ctx.beginPath(); ctx.moveTo(10, b.y0); ctx.lineTo(W - 10, b.y0); ctx.stroke();
+      ctx.fillStyle = b.color; ctx.font = '11px monospace'; ctx.fillText(b.label, 12, b.y0 - 38);
+      ctx.strokeStyle = b.color; ctx.lineWidth = 1.8; ctx.beginPath();
       traces.forEach((pt, idx) => {
         const px = 12 + (idx / Math.max(1, traces.length - 1)) * (W - 24);
         const py = b.y0 - pt[b.key] * b.scale;
@@ -802,95 +753,104 @@
       });
       ctx.stroke();
     });
-
-    // Draw +/- tau threshold rails on Residual band
-    const railTop = 275 - tau * 260;
-    const railBot = 275 + tau * 260;
-    ctx.strokeStyle = '#f87171';
-    ctx.setLineDash([4, 4]);
-    ctx.beginPath();
-    ctx.moveTo(10, railTop); ctx.lineTo(W - 10, railTop);
-    ctx.moveTo(10, railBot); ctx.lineTo(W - 10, railBot);
-    ctx.stroke();
-    ctx.setLineDash([]);
+    const resScale = 36 / maxRes;
+    ctx.strokeStyle = '#f87171'; ctx.setLineDash([4, 4]); ctx.beginPath();
+    ctx.moveTo(10, 275 - tau * resScale); ctx.lineTo(W - 10, 275 - tau * resScale);
+    ctx.moveTo(10, 275 + tau * resScale); ctx.lineTo(W - 10, 275 + tau * resScale);
+    ctx.stroke(); ctx.setLineDash([]);
   }
-
   async function runSensor() {
     const mode = document.getElementById('sensor-mode').value;
-    const N = parseInt(document.getElementById('sensor-n').value);
-    const inject = mode === 'signal';
-    let valid = 0, rejected = 0, resSum = 0;
-    const traces = [];
+    const traces = new Array();
+    let valid = 0, rejected = 0, resSum = 0, tau = 0.035;
 
-    for (let t = 0; t < N; t++) {
-      let vib = Math.abs(0.05 + 0.04 * Math.sin(t * 1.7));
-      let breath = Math.abs(0.06 + 0.04 * Math.cos(t * 1.3));
-      if (t % 45 === 22) vib += 0.25;
-      const envSum = 1.8 * vib + 1.4 * breath;
-      const gated = (vib > 0.15 || breath > 0.15);
+    if (mode === 'csv') {
+      if (parsedCSVRows.length < 5) { alert('Please upload a valid CSV file first.'); return; }
+      const iObs = parseInt(document.getElementById('col-obs').value), iC1 = parseInt(document.getElementById('col-c1').value), iC2 = parseInt(document.getElementById('col-c2').value);
+      const zGate = parseFloat(document.getElementById('z-gate').value);
+      const c1Vals = parsedCSVRows.map(r => r[iC1]);
+      const c1Mean = c1Vals.reduce((a, b) => a + b, 0) / c1Vals.length;
+      const c1Std = Math.sqrt(c1Vals.reduce((a, b) => a + (b - c1Mean) ** 2, 0) / c1Vals.length) || 1e-9;
+      const cleanIdx = new Array();
+      parsedCSVRows.forEach((r, idx) => { if (Math.abs(r[iC1] - c1Mean) <= zGate * c1Std) cleanIdx.push(idx); });
 
-      const trueSig = inject ? 0.08 * Math.sin(2 * Math.PI * t / 20) : 0.0;
-      const noise = 0.012 * Math.sin(t * 7.1);
-      const observed = envSum + noise + trueSig;
-      const signedRes = gated ? 0.0 : (observed - envSum);
+      const obsClean = cleanIdx.map(i => parsedCSVRows[i][iObs]), c1Clean = cleanIdx.map(i => parsedCSVRows[i][iC1]);
+      const meanO = obsClean.reduce((a, b) => a + b, 0) / obsClean.length, mean1 = c1Clean.reduce((a, b) => a + b, 0) / c1Clean.length;
+      let num1 = 0, den1 = 0;
+      for (let k = 0; k < cleanIdx.length; k++) { num1 += (c1Clean[k] - mean1) * (obsClean[k] - meanO); den1 += (c1Clean[k] - mean1) ** 2; }
+      const b1 = den1 > 0 ? num1 / den1 : 0;
 
-      traces.push({ obs: observed, env: envSum, res: signedRes });
-      if (gated) { rejected++; continue; }
-      resSum += Math.abs(signedRes);
-      valid++;
+      let b2 = 0, mean2 = 0;
+      if (iC2 >= 0) {
+        const c2Clean = cleanIdx.map(i => parsedCSVRows[i][iC2]);
+        mean2 = c2Clean.reduce((a, b) => a + b, 0) / c2Clean.length;
+        let num2 = 0, den2 = 0;
+        for (let k = 0; k < cleanIdx.length; k++) { num2 += (c2Clean[k] - mean2) * ((obsClean[k] - meanO) - b1 * (c1Clean[k] - mean1)); den2 += (c2Clean[k] - mean2) ** 2; }
+        b2 = den2 > 0 ? num2 / den2 : 0;
+      }
+      const b0 = meanO - b1 * mean1 - b2 * mean2;
+      const cleanAbsRes = new Array();
+
+      parsedCSVRows.forEach((r, idx) => {
+        const gated = !cleanIdx.includes(idx);
+        const envFit = b0 + b1 * r[iC1] + (iC2 >= 0 ? b2 * r[iC2] : 0);
+        const signedRes = gated ? 0.0 : (r[iObs] - envFit);
+        traces.push({ obs: r[iObs], env: envFit, res: signedRes });
+        if (gated) { rejected++; } else { valid++; resSum += Math.abs(signedRes); cleanAbsRes.push(Math.abs(signedRes)); }
+      });
+
+      const meanRes = resSum / Math.max(1, valid);
+      const resStd = Math.sqrt(cleanAbsRes.reduce((a, b) => a + (b - meanRes) ** 2, 0) / Math.max(1, valid));
+      tau = Math.max(1e-5, 1.5 * resStd);
+      const verdict = (meanRes > tau) ? 'TIER 5 CANDIDATE RESIDUAL (Exceeds tau)' : 'CLEARED (Explained by Control Sensors)';
+      document.getElementById('sensor-output').textContent =
+        `CSV Rows: ${parsedCSVRows.length} | Rejected Spikes: ${rejected} | Valid: ${valid}\nOLS Weights: b1=${b1.toFixed(3)}, b2=${b2.toFixed(3)}\nMean Residual: ${meanRes.toFixed(5)} | Threshold tau: ${tau.toFixed(5)}\nVerdict: ${verdict}`;
+      drawOscilloscope(traces, tau);
+      await updateProvenance({ module: "apophatic_csv_audit", rows: parsedCSVRows.length, valid, rejected, mean_residual: +meanRes.toFixed(5), verdict });
+      return;
     }
 
+    const N = parseInt(document.getElementById('sensor-n').value);
+    const inject = mode === 'signal';
+    for (let t = 0; t < N; t++) {
+      let vib = Math.abs(0.05 + 0.04 * Math.sin(t * 1.7)), breath = Math.abs(0.06 + 0.04 * Math.cos(t * 1.3));
+      if (t % 45 === 22) vib += 0.25;
+      const envSum = 1.8 * vib + 1.4 * breath, gated = (vib > 0.15 || breath > 0.15);
+      const observed = envSum + 0.012 * Math.sin(t * 7.1) + (inject ? 0.08 * Math.sin(2 * Math.PI * t / 20) : 0.0);
+      const signedRes = gated ? 0.0 : (observed - envSum);
+      traces.push({ obs: observed, env: envSum, res: signedRes });
+      if (gated) { rejected++; continue; }
+      resSum += Math.abs(signedRes); valid++;
+    }
     const meanRes = resSum / Math.max(1, valid);
-    const tau = 0.035;
-    const pass = meanRes > tau;
-    const verdict = pass ? 'TIER 5 CANDIDATE RESIDUAL (Exceeds tau)' : 'CLEARED (Explained by Ordinary Noise)';
-
+    const verdict = (meanRes > tau) ? 'TIER 5 CANDIDATE RESIDUAL (Exceeds tau)' : 'CLEARED (Explained by Ordinary Noise)';
     document.getElementById('sensor-output').textContent =
-      `Total Samples:             ${N}\n` +
-      `Rejected Artifacts (Pi_K): ${rejected}\n` +
-      `Valid Clean Samples:       ${valid}\n` +
-      `Mean Apophatic Residual:   ${meanRes.toFixed(5)}\n` +
-      `Noise Threshold (tau):     ${tau.toFixed(5)}\n` +
-      `----------------------------------------\n` +
-      `Tier Verdict:              ${verdict}`;
-
+      `Total Samples: ${N} | Rejected Spikes: ${rejected} | Valid: ${valid}\nMean Residual: ${meanRes.toFixed(5)} | Threshold tau: ${tau.toFixed(5)}\nVerdict: ${verdict}`;
     drawOscilloscope(traces, tau);
     await updateProvenance({ module: "apophatic_sensor_audit", mode, N, mean_residual: +meanRes.toFixed(5), verdict });
   }
 
-  // --- 5. HISTORICAL ORACLES ---
   async function runUrim() {
     const valid = document.getElementById('urim-valid').value === 'true';
     if (!valid) {
-      document.getElementById('urim-output').textContent =
-        `State:   SILENCE (No Lot Emerged)\nCoherence C: 0.0000\nReason:  Boundary Constraint K violated (cf. 1 Sam 28:6)`;
+      document.getElementById('urim-output').textContent = `State: SILENCE (No Lot Emerged)\nCoherence C: 0.0000\nReason: Boundary Constraint K violated (cf. 1 Sam 28:6)`;
       await updateProvenance({ module: "urim_thummim", outcome: "SILENCE", coherence: 0 });
       return;
     }
     const bit = Math.random() < 0.5 ? 0 : 1;
     const label = bit === 1 ? 'THUMMIM (Blameless / Yes)' : 'URIM (Guilty / No)';
-    document.getElementById('urim-output').textContent =
-      `Binary Draw (Z_2): ${bit}\nOracle Output:     ${label}\nCoherence C:       1.0000`;
+    document.getElementById('urim-output').textContent = `Binary Draw (Z_2): ${bit}\nOracle Output: ${label}\nCoherence C: 1.0000`;
     await updateProvenance({ module: "urim_thummim", bit, outcome: label });
   }
 
   async function runIChing() {
-    const lines = [];
-    for (let i = 0; i < 6; i++) {
-      lines.push((Math.random() < 0.5 ? 2 : 3) + (Math.random() < 0.5 ? 2 : 3) + (Math.random() < 0.5 ? 2 : 3));
-    }
+    const lines = new Array();
+    for (let i = 0; i < 6; i++) lines.push((Math.random() < 0.5 ? 2 : 3) + (Math.random() < 0.5 ? 2 : 3) + (Math.random() < 0.5 ? 2 : 3));
     const pBits = lines.map(l => (l === 7 || l === 9) ? 1 : 0);
     const rBits = lines.map((l, i) => (l === 6 || l === 9) ? 1 - pBits[i] : pBits[i]);
-    const pIdx = pBits.reduce((acc, b, i) => acc + b * (1 << i), 0);
-    const rIdx = rBits.reduce((acc, b, i) => acc + b * (1 << i), 0);
-    const moving = lines.filter(l => l === 6 || l === 9).length;
-
+    const pIdx = pBits.reduce((acc, b, i) => acc + b * (1 << i), 0), rIdx = rBits.reduce((acc, b, i) => acc + b * (1 << i), 0);
     document.getElementById('iching-output').textContent =
-      `Tossed Lines (Bottom->Top): [${lines.join(', ')}]\n` +
-      `Primary State (Z_2)^6:      ${pBits.join('')} (Index ${pIdx}/63)\n` +
-      `Moving Lines (6 or 9):      ${moving}\n` +
-      `Relating State (Z_2)^6:     ${rBits.join('')} (Index ${rIdx}/63)`;
-
+      `Lines: [${lines.join(', ')}]\nPrimary (Z_2)^6: ${pBits.join('')} (Index ${pIdx}/63)\nRelating (Z_2)^6: ${rBits.join('')} (Index ${rIdx}/63)`;
     await updateProvenance({ module: "iching_oracle", lines, primary: pBits.join(''), relating: rBits.join('') });
   }
 
