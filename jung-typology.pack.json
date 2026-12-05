@@ -1,0 +1,49 @@
+{
+  "pack_name": "Jungian Typology, Autonomous Complexes & Active Imagination",
+  "category": "Analytical Psychology & Depth Integration",
+  "epistemic_note": "Psychological reflection and shadow-integration framework; non-predictive.",
+  "entries": [
+    {
+      "term": "1. Thinking Function (Logos · Objective Structure)",
+      "source": "Carl Jung · Psychological Types (1921) · Rational Judging Axis",
+      "teaching": "Thinking evaluates reality through logical consistency, cause-and-effect, and structural rules. When balanced, it brings clarity; when overused at the expense of Feeling, it becomes rigid and detached.",
+      "practice_prompt": "Examine your current situation strictly on objective facts and logical consequences—what does the evidence say without emotional coloring?",
+      "tmr_cue": "Clarify the structure; let logic serve truth without hardening the heart."
+    },
+    {
+      "term": "2. Feeling Function (Eros · Value & Relational Alignment)",
+      "source": "Carl Jung · Psychological Types (1921) · Rational Judging Axis",
+      "teaching": "In Jung's system, Feeling is not passive emotion—it is a rational judging function that weighs worth, ethical alignment, and human impact. Ignoring it creates blind spots in relationships and leadership.",
+      "practice_prompt": "Step back from pure efficiency: what truly matters here, and how does this choice affect the well-being of the people involved?",
+      "tmr_cue": "Weigh true worth; align action with enduring human value."
+    },
+    {
+      "term": "3. Sensation Function (Concrete Reality & Present Fact)",
+      "source": "Carl Jung · Psychological Types (1921) · Irrational Perceiving Axis",
+      "teaching": "Sensation anchors consciousness in tangible, measurable reality right here and now—body posture, physical environment, and verified details—preventing the mind from drifting into untethered speculation.",
+      "practice_prompt": "Ground yourself in the immediate physical room: what concrete details or bodily signals are you overlooking right now?",
+      "tmr_cue": "Return to the body and present ground; verify what is physically real."
+    },
+    {
+      "term": "4. Intuition Function (Hidden Patterns & Future Possibilities)",
+      "source": "Carl Jung · Psychological Types (1921) · Irrational Perceiving Axis",
+      "teaching": "Intuition perceives unconscious connections, emerging trajectories, and underlying possibilities before they become obvious. Untempered by Sensation, however, it easily slips into catastrophizing or projection.",
+      "practice_prompt": "What underlying pattern or emerging possibility is trying to get your attention—and how can you test it against concrete facts?",
+      "tmr_cue": "Read the pattern clearly, then anchor every insight in reality."
+    },
+    {
+      "term": "5. Autonomous Complexes & Inferior Function Grip",
+      "source": "Carl Jung · A Review of the Complex Theory (1934)",
+      "teaching": "Split-off emotional clusters behave like independent sub-personalities when triggered ('People do not have complexes; complexes have people'). Recognizing when an inferior function erupts breaks its compulsive grip.",
+      "practice_prompt": "Notice any sudden overreaction, defensiveness, or mood shift today: what wounded part of your psyche is speaking right now?",
+      "tmr_cue": "Name the complex without becoming it; restore conscious stewardship."
+    },
+    {
+      "term": "6. Active Imagination & The Vas Hermeticum (Sealed Vessel)",
+      "source": "Carl Jung · The Red Book (Liber Novus) & Psychology and Alchemy",
+      "teaching": "Deep inner dialogue requires a strong psychological container (vas Hermeticum)—clear time boundaries, ethical honesty, and written grounding—so unconscious heat transforms into insight rather than overwhelm.",
+      "practice_prompt": "Engage your inner tension honestly as a dialogue partner, then seal the session with one concrete, grounded step in daily life.",
+      "tmr_cue": "Hold the vessel steady; close the dialogue cleanly and return to waking life."
+    }
+  ]
+}
