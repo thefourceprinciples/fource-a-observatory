@@ -1,0 +1,42 @@
+{
+  "pack_name": "Second Temple Watchers, Jubilees & Ancient Near Eastern Oracles",
+  "category": "Biblical & Second Temple Historical Taxonomies",
+  "epistemic_note": "Historical and literary study lens on ancient views of power, boundary-crossing, and ethics.",
+  "entries": [
+    {
+      "term": "1. Premature Power vs. Moral Wisdom (1 Enoch 7–8 & 16)",
+      "source": "Second Temple Book of the Watchers (3rd–2nd Century BCE)",
+      "teaching": "In the Enochic tradition, fallen Watchers leaked restricted celestial arts—weaponry, cosmetics, astrology, and root-cutting—to humanity before moral maturity existed, producing technical power without ethical restraint.",
+      "practice_prompt": "Where in your work or life are you chasing advanced tools, shortcuts, or leverage before building the ethical maturity to hold them?",
+      "tmr_cue": "Power without moral clearing becomes distortion; build wisdom before leverage."
+    },
+    {
+      "term": "2. Rival Libraries: Omen-Reading vs. Healing Wisdom (Jubilees 8 & 10)",
+      "source": "Book of Jubilees (2nd Century BCE)",
+      "teaching": "Jubilees contrasts Kainam secretly copying pre-Flood astrological omen-tablets with Noah recording angelic herbal remedies for healing—drawing a sharp line between fatalistic manipulation and constructive care.",
+      "practice_prompt": "Is your current focus aimed at controlling or predicting others, or at healing and strengthening what has been entrusted to you?",
+      "tmr_cue": "Choose constructive stewardship over fatalistic manipulation."
+    },
+    {
+      "term": "3. Urim & Thummim: Passive Submission vs. Coercive Control",
+      "source": "Exodus 28:30 · 1 Samuel 14:41 · Proverbs 16:33",
+      "teaching": "Ancient Israel banned coercive omen-reading while preserving binary priestly lot-casting because lots required zero magical skill and left the outcome—including complete silence—sovereignly open.",
+      "practice_prompt": "Where are you trying to force a guaranteed outcome instead of releasing control and accepting honest feedback—even if the answer is 'wait'?",
+      "tmr_cue": "Relinquish coercive control; accept honest silence as valid feedback."
+    },
+    {
+      "term": "4. Root-Cutting (Rhizotomia) vs. Lawful Medicine",
+      "source": "1 Enoch 7:1 · Sirach 38:4 · Greco-Roman & Jewish Pharmacology",
+      "teaching": "Antiquity separated secretive root-cutters (pharmakeia) who mixed psychoactive poisons and binding spells from transparent physicians who used natural remedies openly for restoration.",
+      "practice_prompt": "Examine your methods: are your tools and intentions transparent and restorative, or shrouded in secrecy and manipulation?",
+      "tmr_cue": "Keep methods transparent; direct every tool toward genuine restoration."
+    },
+    {
+      "term": "5. Revealed Duty vs. Secret Things (Deuteronomy 29:29)",
+      "source": "Deuteronomy 29:29 & Daniel 2",
+      "teaching": "Biblical wisdom draws an explicit boundary: 'The secret things belong to the Lord our God, but the things that are revealed belong to us... that we may do all the words of this law.' Ethical action outranks esoteric speculation.",
+      "practice_prompt": "Set aside hidden mysteries you cannot know today—what clear, revealed responsibility is sitting right in front of you to fulfill?",
+      "tmr_cue": "Release the unrevealed; act faithfully on what is already clear."
+    }
+  ]
+}
